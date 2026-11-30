@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcards | STRUCTURA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="flashcards.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/structura_logo.png" alt="STRUCTURA logo" class="logo-icon">
+            <div class="logo-text">
+                <h1>STRUCTURA</h1>
+                <p>STRUCTURAL THEORY</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="library.html" class="nav-button">Library</a>
+            <a href="flashcards.html" class="nav-button">Flashcards</a>
+
+            <button id="theme-toggle" class="theme-toggle" type="button"
+                aria-label="Switch to dark mode" title="Switch to dark mode">
+                <span id="theme-icon">☾</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="flash-page">
+
+        <section class="flash-hero">
+            <p class="section-label">STRUCTURA REVIEW</p>
+            <h2>Formula Flashcards.</h2>
+            <p>Recall the formula first, then flip the card to check your answer.</p>
+        </section>
+
+        <div class="flash-filters" id="flash-filters"></div>
+
+        <div class="flash-status">
+            <span id="flash-progress"></span>
+            <span id="flash-score"></span>
+        </div>
+
+        <div class="flash-card" id="flash-card" role="button" tabindex="0" aria-live="polite"></div>
+
+        <div class="flash-actions" id="flash-answer-actions">
+            <button type="button" class="flash-btn" id="flash-again">✗ Review again</button>
+            <button type="button" class="flash-btn primary" id="flash-knew">✓ I knew it</button>
+        </div>
+
+        <div class="flash-actions">
+            <button type="button" class="flash-btn" id="flash-restart">⇄ Shuffle and restart</button>
+            <button type="button" class="flash-btn primary" id="flash-missed">Review missed cards</button>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="flashcards.js"></script>
+</body>
+</html>

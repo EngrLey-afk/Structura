@@ -1,0 +1,1879 @@
+
+/* =========================================
+   STRUCTURA — GLOBAL STYLES
+========================================= */
+
+
+:root {
+    --pink: #C879A1;
+    --pink-dark: #995675;
+    --pink-light: #E7AFCB;
+    --pink-pale: #F4CDDF;
+
+    --text-dark: #75465F;
+    --text-muted: #986F87;
+
+    --white: #FBE5ED;
+    --border: #E5B7CD;
+}
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--pink-pale);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* =========================================
+   PAGE CONTAINER
+========================================= */
+
+body {
+    padding: 30px 20px;
+}
+
+.navbar,
+main,
+.footer {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+    background-color: #e8c4d2;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 22px;
+    color: var(--text-dark);
+}
+
+.logo-text h1 {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.logo-text p {
+    font-size: 12px;
+    color: var(--pink-dark);
+    letter-spacing: 0.3px;
+}
+
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--pink-dark);
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    background-color: #FBE5ED;
+    border: 1px solid #DDA5C2;
+    border-radius: 22px;
+    box-shadow: 0 8px 24px rgba(153, 86, 117, 0.07);
+    padding: 40px;
+    margin-top: 25px;
+    margin-bottom: 60px;
+}
+
+.hero-label {
+    color: #995675;
+    margin-bottom: 12px;
+}
+
+.hero h2 {
+    color: #75465F;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #75465F;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 800px;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--pink);
+    color: var(--white);
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    padding: 12px 15px;
+    border-radius: 12px;
+
+    transition: background-color 0.2s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--pink-dark);
+}
+
+/* Dark mode */
+body.dark-mode .hero {
+    background-color: #765168;
+    border-color: #C18EAA;
+    box-shadow: 0 8px 25px rgba(35, 18, 29, 0.12);
+}
+
+body.dark-mode .hero-label {
+    color: #F3CDE0;
+}
+
+body.dark-mode .hero h2 {
+    color: #FFF1F7;
+}
+
+body.dark-mode .hero-description {
+    color: #F1DCE8;
+}
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+   margin-top: 60px;
+    margin-bottom: 50px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid var(--border);
+}
+
+.about h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.about p {
+    color: var(--text-muted);
+    font-size: 14px;  
+    margin-bottom: 15px;
+}
+
+/* About Structura Section */
+.about {
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+
+/* Footer */
+.footer {
+    margin-top: 60px;
+    padding: 20px 0 10px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 12px;
+}
+
+.footer-content p,
+.footer-bottom p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.footer-bottom {
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+    text-align: center;
+}
+
+/* Footer on smaller screens */
+@media (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .navbar {
+        padding: 15px 0;
+    }
+
+    .hero {
+        padding: 25px 20px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 6px;
+        flex-wrap: wrap;
+    }
+
+    .nav-button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .theme-toggle {
+        min-width: 36px;
+        width: 36px;
+    }}
+
+/* Meet the Creator Box */
+.creator-box {
+    background-color: var(--pink-pale);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 30px;
+    margin-top: 35px;
+}
+
+/* Creator Layout */
+.creator-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* Creator Photo */
+.creator-image {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.creator-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: 43% 70%;
+    border-radius: 18px;
+    display: block;
+}
+
+/* Creator Text */
+.creator-text {
+    flex: 1;
+}
+
+.creator-text h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.creator-text p {
+    margin-bottom: 15px;
+}
+
+/* Mobile Layout */
+@media (max-width: 600px) {
+    .creator-box {
+        padding: 20px;
+    }
+
+    .creator-content {
+        flex-direction: column;
+    }
+
+    .creator-image {
+        width: 100%;
+        max-width: 250px;
+    }
+}/* =========================
+   DARK PINK MODE
+========================= */
+
+body.dark-mode {
+    --pink: #C993AC;
+    --pink-dark: #D7A6BE;
+    --pink-light: #875A70;
+    --pink-pale: #593849;
+
+    --text-dark: #F9EAF2;
+    --text-muted: #D5B8C8;
+
+    --white: #684457;
+    --border: #916D83;
+}
+
+
+/* =========================
+   ARCHITECTURAL BACKGROUND TEXTURE
+========================= */
+
+/* Light Mode */
+body {
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 50px,
+            rgba(152, 107, 132, 0.065) 50px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 50px,
+            rgba(152, 107, 132, 0.065) 50px
+        ),
+        linear-gradient(
+            135deg,
+            transparent 48.5%,
+            rgba(152, 107, 132, 0.055) 49.5%,
+            transparent 50.5%
+        );
+}
+
+/* Dark Pink Mode */
+body.dark-mode {
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 49px,
+            rgba(255, 220, 238, 0.055) 50px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 49px,
+            rgba(255, 220, 238, 0.055) 50px
+        ),
+        linear-gradient(
+            135deg,
+            transparent 48.5%,
+            rgba(255, 220, 238, 0.045) 49.5%,
+            transparent 50.5%
+        );
+}
+
+/* Navigation Layout */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Navigation Buttons + Theme Button */
+.nav-button,
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 38px;
+    padding: 8px 16px;
+
+    background-color: var(--pink-pale);
+    color: var(--text-dark);
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    font-family: inherit;
+    font-size: 13px;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: background-color 0.25s ease,
+                color 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+/* Theme Button Size */
+.theme-toggle {
+    width: 38px;
+    min-width: 38px;
+    padding: 0;
+    font-size: 19px;
+}
+
+/* Hover Effect */
+.nav-button:hover,
+.theme-toggle:hover {
+    background-color: var(--pink-light);
+    transform: translateY(-1px);
+}
+/* About Section Label with Right-Side Line */
+.about-label {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.about-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--pink);
+    opacity: 0.6;
+}
+/* ============================= */
+/* LIBRARY SEARCH BAR */
+/* ============================= */
+
+.library-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    max-width: 550px;
+
+    margin-top: 30px;
+    padding: 14px 20px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    transition: 0.3s ease;
+}
+
+.search-icon {
+    font-size: 22px;
+    color: var(--pink-dark);
+    opacity: 0.75;
+}
+
+.library-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.library-search input::placeholder {
+    color: var(--text-muted);
+    opacity: 0.8;
+}
+
+/* Search bar focus effect */
+.library-search:focus-within {
+    border-color: var(--pink);
+    box-shadow: 0 0 0 3px rgba(200, 121, 161, 0.12);
+}
+/* ============================= */
+/* COURSE CONTENT */
+/* ============================= */
+
+.course-content {
+    margin-top: 75px;
+    padding-bottom: 60px;
+}
+
+.course-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.course-heading-left h2 {
+    font-size: 32px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin: 8px 0;
+}
+
+.course-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.course-heading-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-shrink: 0;
+}
+
+.topic-count {
+    color: var(--text-muted);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.topic-count span {
+    color: var(--pink-dark);
+    font-weight: 600;
+    font-size: 18px;
+    margin-right: 4px;
+}
+
+.view-toggle {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.view-btn {
+    border: none;
+    padding: 9px 13px;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.view-btn.active {
+    background-color: var(--pink);
+    color: #FFF8FC;
+}
+
+.view-btn:hover:not(.active) {
+    background-color: var(--pink-pale);
+    color: var(--pink-dark);
+}
+
+.view-icon {
+    margin-right: 5px;
+}
+
+/* ============================= */
+/* TOPIC LIST */
+/* ============================= */
+
+.topic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.topic-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 24px 28px;
+    min-height: 120px;
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    text-decoration: none;
+    color: inherit;
+
+    transition: transform 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.topic-rose-white {
+    background-color: #FFF8FC;
+}
+
+.topic-blush {
+    background-color: #F4CDDF;
+}
+
+.topic-item:hover {
+    transform: translateY(-3px);
+    border-color: var(--pink);
+    box-shadow: 0 8px 20px rgba(153, 86, 117, 0.08);
+}
+
+.topic-number {
+    font-size: 28px;
+    font-weight: 500;
+    color: #C879A1;
+    min-width: 48px;
+}
+
+.topic-info {
+    flex: 1;
+}
+
+.topic-info h3 {
+    color: #75465F;
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+.topic-info p {
+    color: #986F87;
+    font-size: 13px;
+    line-height: 1.7;
+    max-width: 700px;
+}
+
+.topic-arrow {
+    font-size: 22px;
+    color: #995675;
+    transition: transform 0.25s ease;
+}
+
+.topic-item:hover .topic-arrow {
+    transform: translate(3px, -3px);
+}
+
+/* ============================= */
+/* GRID VIEW */
+/* ============================= */
+
+.topic-list.grid-view {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.grid-view .topic-item {
+    min-height: 220px;
+    padding: 25px;
+    align-items: flex-start;
+    position: relative;
+    gap: 16px;
+}
+
+.grid-view .topic-number {
+    font-size: 23px;
+    min-width: auto;
+}
+
+.grid-view .topic-info {
+    padding-top: 4px;
+}
+
+.grid-view .topic-info h3 {
+    font-size: 17px;
+}
+
+.grid-view .topic-info p {
+    margin-top: 10px;
+}
+
+.grid-view .topic-arrow {
+    position: absolute;
+    bottom: 22px;
+    right: 25px;
+}
+
+/* ============================= */
+/* DARK MODE */
+/* ============================= */
+
+body.dark-mode .topic-rose-white {
+    background-color: #684457;
+}
+
+body.dark-mode .topic-blush {
+    background-color: #593849;
+}
+
+body.dark-mode .topic-number {
+    color: #D7A6BE;
+}
+
+body.dark-mode .topic-info h3 {
+    color: #F9EAF2;
+}
+
+body.dark-mode .topic-info p {
+    color: #D5B8C8;
+}
+
+body.dark-mode .topic-arrow {
+    color: #E7AFCB;
+}
+
+body.dark-mode .view-btn.active {
+    background-color: var(--pink);
+    color: #FFF8FC;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .course-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .course-heading-right {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .course-heading-left h2 {
+        font-size: 27px;
+    }
+
+    .topic-item {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .topic-number {
+        font-size: 23px;
+        min-width: 35px;
+    }
+
+    .topic-info h3 {
+        font-size: 15px;
+    }
+
+    .topic-info p {
+        font-size: 12px;
+    }
+
+    .grid-view .topic-item {
+        min-height: 240px;
+        padding: 20px;
+    }
+
+    .topic-list.grid-view {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .topic-list.grid-view {
+        grid-template-columns: 1fr;
+    }
+
+    .grid-view .topic-item {
+        min-height: 180px;
+    }
+
+    .topic-item {
+        gap: 12px;
+        padding: 17px;
+    }
+
+    .topic-arrow {
+        font-size: 18px;
+    }
+}
+/* ==========================================
+   STRUCTURA LIBRARY - FINAL VISUAL CORRECTION
+   ========================================== */
+
+/* 1. EXPLORE LIBRARY - STRONGER HERO SECTION */
+
+.library-page .library-hero {
+    background-color: #F4CDDF;
+    border: 1px solid #E5B7CD;
+    border-radius: 22px;
+    padding: 40px;
+    margin-top: 25px;
+    margin-bottom: 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Keep hero content above its decoration */
+.library-page .library-hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* Decorative curved detail */
+.library-page .library-hero::after {
+    content: "";
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    border: 1px solid #C879A1;
+    border-radius: 50%;
+    right: -85px;
+    top: -100px;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.library-page .library-hero::before {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border: 1px solid #C879A1;
+    border-radius: 50%;
+    right: -45px;
+    top: -60px;
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+/* 2. SEARCH BAR - USE FULL AVAILABLE WIDTH */
+
+.library-page .library-hero .library-search {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+    margin-top: 30px;
+}
+
+/* 3. BETTER SEPARATION OF COURSE CONTENT */
+
+.library-page .course-content {
+    margin-top: 45px;
+    padding-top: 40px;
+    border-top: 2px solid var(--border);
+}
+
+/* 4. LIST VIEW - STRONGER COLOR CONTRAST */
+
+/* Light cards */
+.topic-list:not(.grid-view) .topic-item:nth-child(1),
+.topic-list:not(.grid-view) .topic-item:nth-child(3),
+.topic-list:not(.grid-view) .topic-item:nth-child(5) {
+    background-color: #FFF8FC;
+}
+
+/* Pink cards */
+.topic-list:not(.grid-view) .topic-item:nth-child(2),
+.topic-list:not(.grid-view) .topic-item:nth-child(4) {
+    background-color: #EFBBD3;
+}
+
+/* 5. GRID VIEW - CORRECT COLOR PATTERN */
+
+/* Rose White: 1, 4, 5 */
+.topic-list.grid-view .topic-item:nth-child(1),
+.topic-list.grid-view .topic-item:nth-child(4),
+.topic-list.grid-view .topic-item:nth-child(5) {
+    background-color: #FFF8FC !important;
+}
+
+/* Blush Pink: 2, 3 */
+.topic-list.grid-view .topic-item:nth-child(2),
+.topic-list.grid-view .topic-item:nth-child(3) {
+    background-color: #EFBBD3 !important;
+}
+
+/* 6. DARK MODE - HERO */
+
+body.dark-mode .library-page .library-hero {
+    background-color: #684457;
+    border-color: #916D83;
+}
+
+body.dark-mode .library-page .library-hero::after,
+body.dark-mode .library-page .library-hero::before {
+    border-color: #E7AFCB;
+    opacity: 0.15;
+}
+
+/* 7. DARK MODE - LIST VIEW */
+
+/* Rose White topics */
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(1),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(3),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(5) {
+    background-color: #684457;
+}
+
+/* More visible pink for topics 2 and 4 */
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(2),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(4) {
+    background-color: #79536A;
+}
+
+/* 8. DARK MODE - GRID VIEW COLOR PATTERN */
+
+/* Rose White: 1, 4, 5 */
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(1),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(4),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(5) {
+    background-color: #684457 !important;
+}
+
+/* Blush Pink: 2, 3 */
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(2),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(3) {
+    background-color: #79536A !important;
+}
+
+/* 9. MOBILE ADJUSTMENTS */
+
+@media (max-width: 768px) {
+    .library-page .library-hero {
+        padding: 30px 25px;
+    }
+
+    .library-page .course-content {
+        margin-top: 35px;
+        padding-top: 30px;
+    }
+}
+
+@media (max-width: 520px) {
+    .library-page .library-hero {
+        padding: 25px 20px;
+    }
+}
+/* ==========================================
+   TOPIC CARDS - STRONGER CONTRAST
+   ========================================== */
+
+/* LIGHT MODE - LIST VIEW */
+.topic-list:not(.grid-view) .topic-item:nth-child(1),
+.topic-list:not(.grid-view) .topic-item:nth-child(3),
+.topic-list:not(.grid-view) .topic-item:nth-child(5) {
+    background-color: #FFF8FC !important;
+    border-color: #D9A4BE !important;
+}
+
+.topic-list:not(.grid-view) .topic-item:nth-child(2),
+.topic-list:not(.grid-view) .topic-item:nth-child(4) {
+    background-color: #E7AFCB !important;
+    border-color: #C879A1 !important;
+}
+
+
+/* LIGHT MODE - GRID VIEW */
+.topic-list.grid-view .topic-item:nth-child(1),
+.topic-list.grid-view .topic-item:nth-child(4),
+.topic-list.grid-view .topic-item:nth-child(5) {
+    background-color: #FFF8FC !important;
+    border-color: #D9A4BE !important;
+}
+
+.topic-list.grid-view .topic-item:nth-child(2),
+.topic-list.grid-view .topic-item:nth-child(3) {
+    background-color: #E7AFCB !important;
+    border-color: #C879A1 !important;
+}
+
+
+/* DARK MODE - LIST VIEW */
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(1),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(3),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(5) {
+    background-color: #80566E !important;
+    border-color: #A77F98 !important;
+}
+
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(2),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(4) {
+    background-color: #94647F !important;
+    border-color: #C18EAA !important;
+}
+
+
+/* DARK MODE - GRID VIEW */
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(1),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(4),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(5) {
+    background-color: #80566E !important;
+    border-color: #A77F98 !important;
+}
+
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(2),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(3) {
+    background-color: #94647F !important;
+    border-color: #C18EAA !important;
+}
+
+
+/* HOVER - SUBTLE LIFT */
+.topic-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(117, 70, 95, 0.15);
+}
+/* ==========================================
+   DARK MODE - STRONGER SURFACE CONTRAST
+   ========================================== */
+
+/* 1. LIBRARY HERO PANEL */
+body.dark-mode .library-page .library-hero {
+    background-color: #765168;
+    border: 1px solid #C18EAA;
+    box-shadow: 0 8px 25px rgba(35, 18, 29, 0.12);
+}
+
+/* Hero text contrast */
+body.dark-mode .library-hero .section-label {
+    color: #F3CDE0;
+}
+
+body.dark-mode .library-hero h2 {
+    color: #FFF1F7;
+}
+
+body.dark-mode .library-hero > p:not(.section-label) {
+    color: #F1DCE8;
+}
+
+/* Search surface inside hero */
+body.dark-mode .library-search {
+    background-color: #593B50;
+    border-color: #B1849C;
+}
+
+body.dark-mode .library-search input {
+    color: #FFF1F7;
+}
+
+body.dark-mode .library-search input::placeholder {
+    color: #D8B8CA;
+}
+
+body.dark-mode .search-icon {
+    color: #E9BBD2;
+}
+
+
+/* 2. TOPIC CARDS - LIST VIEW */
+
+/* Light rose cards */
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(1),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(3),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(5) {
+    background-color: #80566E !important;
+    border: 1px solid #B88BA5 !important;
+}
+
+/* Stronger pink cards */
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(2),
+body.dark-mode .topic-list:not(.grid-view) .topic-item:nth-child(4) {
+    background-color: #986D86 !important;
+    border: 1px solid #D0A3BC !important;
+}
+
+
+/* 3. TOPIC CARDS - GRID VIEW */
+
+/* Rose White: 1, 4, 5 */
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(1),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(4),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(5) {
+    background-color: #80566E !important;
+    border: 1px solid #B88BA5 !important;
+}
+
+/* Pink: 2, 3 */
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(2),
+body.dark-mode .topic-list.grid-view .topic-item:nth-child(3) {
+    background-color: #986D86 !important;
+    border: 1px solid #D0A3BC !important;
+}
+
+
+/* 4. TOPIC CARD TEXT */
+body.dark-mode .topic-item .topic-number {
+    color: #F1C6DB;
+}
+
+body.dark-mode .topic-item .topic-info h3 {
+    color: #FFF4F9;
+}
+
+body.dark-mode .topic-item .topic-info p {
+    color: #EAD5E3;
+}
+
+body.dark-mode .topic-item .topic-arrow {
+    color: #F1C6DB;
+}
+
+
+/* 5. HOVER - MORE NOTICEABLE */
+body.dark-mode .topic-item:hover {
+    border-color: #E4B5CE !important;
+    box-shadow: 0 10px 24px rgba(20, 10, 18, 0.22);
+}
+
+
+/* 6. COURSE CONTENT DIVIDER */
+body.dark-mode .course-content {
+    border-top-color: #98718A;
+}
+/* ==========================================
+   LIGHT MODE - LIBRARY HERO CONTRAST FIX
+   ========================================== */
+
+body:not(.dark-mode) .library-page .library-hero {
+    background-color: #FBE5ED;
+    border: 1px solid #DDA5C2;
+    box-shadow: 0 8px 24px rgba(153, 86, 117, 0.07);
+}
+
+/* Hero text */
+body:not(.dark-mode) .library-hero .section-label {
+    color: #995675;
+}
+
+body:not(.dark-mode) .library-hero h2 {
+    color: #75465F;
+}
+
+body:not(.dark-mode) .library-hero > p:not(.section-label) {
+    color: #75465F;
+}
+
+/* Search bar inside hero */
+body:not(.dark-mode) .library-search {
+    background-color: #FFF8FC;
+    border-color: #D9A4BE;
+}
+
+body:not(.dark-mode) .library-search input {
+    color: #75465F;
+}
+
+body:not(.dark-mode) .library-search input::placeholder {
+    color: #986F87;
+}
+
+body:not(.dark-mode) .search-icon {
+    color: #995675;
+}
+/* REMOVE CIRCULAR DECORATION FROM LIBRARY HERO */
+
+.library-page .library-hero::before,
+.library-page .library-hero::after {
+    display: none;
+}
+/* ==========================================
+   STRUCTURA - TOPIC PAGE
+   ========================================== */
+
+.topic-page {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 30px 0 80px;
+}
+
+/* BREADCRUMB */
+
+.topic-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.topic-breadcrumb a {
+    color: var(--pink-dark);
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.topic-breadcrumb a:hover {
+    color: var(--pink);
+}
+
+.topic-breadcrumb span:last-child {
+    color: var(--text-dark);
+}
+
+/* TOPIC HERO */
+
+.topic-hero {
+    padding: 35px;
+    border-radius: 20px;
+    background-color: var(--pink-pale);
+    border: 1px solid var(--border);
+    margin-bottom: 40px;
+}
+
+.topic-hero .section-label {
+    margin-bottom: 12px;
+}
+
+.topic-hero h2 {
+    color: var(--text-dark);
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.topic-hero > p:last-child {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 800px;
+}
+
+/* MAIN TOPIC LAYOUT */
+
+.topic-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 35px;
+    align-items: start;
+}
+
+/* SIDEBAR */
+
+.topic-sidebar-inner {
+    position: sticky;
+    top: 25px;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background-color: var(--white);
+}
+
+.sidebar-label {
+    color: var(--pink-dark);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+#topic-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.topic-nav-link {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 8px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 1.5;
+    transition: 0.2s ease;
+}
+
+.topic-nav-link:hover,
+.topic-nav-link.active {
+    background-color: var(--pink-pale);
+    color: var(--pink-dark);
+}
+
+/* LESSON CONTENT */
+
+.topic-lesson {
+    min-width: 0;
+}
+
+.lesson-section {
+    padding: 28px;
+    margin-bottom: 22px;
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    scroll-margin-top: 25px;
+}
+
+.lesson-section h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--text-dark);
+    margin-bottom: 18px;
+}
+
+.lesson-section p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-muted);
+}
+
+.lesson-section .lesson-section-number {
+    display: block;
+    color: var(--pink-dark);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+/* EMPTY CONTENT PLACEHOLDER */
+
+.lesson-placeholder {
+    padding: 22px;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    background-color: var(--pink-pale);
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* DARK MODE */
+
+body.dark-mode .topic-hero {
+    background-color: #684457;
+    border-color: #916D83;
+}
+
+body.dark-mode .topic-hero h2 {
+    color: #F9EAF2;
+}
+
+body.dark-mode .topic-hero > p:last-child {
+    color: #D5B8C8;
+}
+
+body.dark-mode .topic-sidebar-inner {
+    background-color: #684457;
+    border-color: #916D83;
+}
+
+body.dark-mode .sidebar-label {
+    color: #E7AFCB;
+}
+
+body.dark-mode .topic-nav-link {
+    color: #D5B8C8;
+}
+
+body.dark-mode .topic-nav-link:hover,
+body.dark-mode .topic-nav-link.active {
+    background-color: #80566E;
+    color: #FFF4F9;
+}
+
+body.dark-mode .lesson-section {
+    background-color: #684457;
+    border-color: #916D83;
+}
+
+body.dark-mode .lesson-section h3 {
+    color: #F9EAF2;
+}
+
+body.dark-mode .lesson-section p {
+    color: #D5B8C8;
+}
+
+body.dark-mode .lesson-section-number {
+    color: #E7AFCB;
+}
+
+body.dark-mode .lesson-placeholder {
+    background-color: #593849;
+    border-color: #916D83;
+    color: #D5B8C8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .topic-page {
+        width: calc(100% - 40px);
+    }
+
+    .topic-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .topic-sidebar-inner {
+        position: static;
+    }
+
+    #topic-navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .topic-hero h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 520px) {
+    .topic-page {
+        padding-top: 20px;
+    }
+
+    .topic-hero {
+        padding: 24px 20px;
+    }
+
+    .topic-hero h2 {
+        font-size: 24px;
+    }
+
+    .lesson-section {
+        padding: 22px 18px;
+    }
+
+    .lesson-section h3 {
+        font-size: 19px;
+    }
+}
+/* ==========================================
+   TOPIC HERO - MATCH LIBRARY HERO DESIGN
+   ========================================== */
+
+/* LIGHT MODE */
+body:not(.dark-mode) .topic-page .topic-hero {
+    background-color: #FBE5ED;
+    border: 1px solid #DDA5C2;
+    box-shadow: 0 8px 24px rgba(153, 86, 117, 0.07);
+    border-radius: 22px;
+    padding: 40px;
+}
+
+/* Light mode text */
+body:not(.dark-mode) .topic-hero .section-label {
+    color: #995675;
+}
+
+body:not(.dark-mode) .topic-hero h2 {
+    color: #75465F;
+}
+
+body:not(.dark-mode) .topic-hero > p:not(.section-label) {
+    color: #75465F;
+}
+
+
+/* DARK MODE */
+body.dark-mode .topic-page .topic-hero {
+    background-color: #765168;
+    border: 1px solid #C18EAA;
+    box-shadow: 0 8px 25px rgba(35, 18, 29, 0.12);
+    border-radius: 22px;
+    padding: 40px;
+}
+
+/* Dark mode text */
+body.dark-mode .topic-hero .section-label {
+    color: #F3CDE0;
+}
+
+body.dark-mode .topic-hero h2 {
+    color: #FFF1F7;
+}
+
+body.dark-mode .topic-hero > p:not(.section-label) {
+    color: #F1DCE8;
+}
+
+
+/* RESPONSIVE PADDING */
+@media (max-width: 768px) {
+    .topic-page .topic-hero {
+        padding: 30px 25px;
+    }
+}
+
+@media (max-width: 520px) {
+    .topic-page .topic-hero {
+        padding: 25px 20px;
+    }
+}
+.topic-hero h2 {
+    font-weight: 700;
+}
+/* BOLD COURSE CONTENT TITLE */
+.library-page h2 {
+    font-weight: 700;
+}
+
+/* BOLD TOPIC TITLES */
+.library-page .topic-item h3 {
+    font-weight: 700;
+}
+/* ==========================================
+   STRUCTURA TOPIC CONTENT — LESSON ELEMENTS
+   ========================================== */
+.lesson-section-header {
+    padding: 0 0 18px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+.lesson-section-header h3 {
+    margin: 0;
+    font-weight: 700;
+}
+.lesson-section-content { display: flex; flex-direction: column; gap: 24px; }
+.lesson-subsection h4, .summary-group h4 {
+    margin: 0 0 12px;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--pink-dark);
+}
+.lesson-subsection p, .lesson-section-content p {
+    margin: 0;
+    line-height: 1.8;
+}
+.concept-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+.concept-card, .concept-list > div {
+    background: var(--pink-pale);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+}
+.concept-card h5 { margin: 0 0 8px; color: var(--pink-dark); font-size: 14px; }
+.concept-card p { font-size: 13px; }
+.concept-list { display: grid; gap: 10px; }
+.concept-list p { margin-top: 6px; font-size: 13px; }
+.lesson-figure {
+    margin: 0;
+    padding: 12px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+}
+.lesson-figure img { display: block; max-width: 100%; max-height: 480px; height: auto; object-fit: contain; margin: 0 auto; }
+.lesson-figure figcaption { margin-top: 10px; color: var(--text-muted); font-size: 12px; line-height: 1.6; }
+.figure-small img { max-height: 360px; }
+.figure-table img { max-height: 520px; }
+.formula-card {
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--pink-pale);
+    overflow-x: auto;
+}
+.formula-label { display: block; margin-bottom: 10px; color: var(--pink-dark); font-size: 11px; font-weight: 700; letter-spacing: 1.1px; }
+.formula { font-family: Georgia, "Times New Roman", serif; font-size: clamp(18px, 2vw, 24px); color: var(--text-dark); text-align: center; white-space: nowrap; padding: 8px 0; }
+.formula-card small { display: block; text-align: center; color: var(--text-muted); margin-top: 5px; font-size: 12px; }
+.fraction { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.15; font-size: .85em; margin: 0 .12em; }
+.fraction span:first-child { border-bottom: 1px solid currentColor; padding: 0 .18em .1em; }
+.fraction span:last-child { padding-top: .1em; }
+.variable-list { padding: 16px 18px; border-left: 3px solid var(--pink); background: var(--white); border-radius: 0 10px 10px 0; }
+.variable-list ul, .note-card ul { margin: 8px 0 0; padding-left: 22px; }
+.variable-list li, .note-card li { margin: 6px 0; line-height: 1.65; color: var(--text-muted); font-size: 13px; }
+.note-card { padding: 16px 18px; border-radius: 12px; border: 1px solid var(--border); background: var(--white); color: var(--text-dark); font-size: 13px; line-height: 1.7; }
+.summary-group { display: flex; flex-direction: column; gap: 12px; }
+.summary-group h4 { margin-bottom: 0; }
+.summary-note { font-size: 12px; color: var(--text-muted); }
+body.dark-mode .concept-card, body.dark-mode .concept-list > div, body.dark-mode .formula-card { background: #593849; border-color: #916D83; }
+body.dark-mode .concept-card h5, body.dark-mode .lesson-subsection h4, body.dark-mode .summary-group h4, body.dark-mode .formula-label { color: #E7AFCB; }
+body.dark-mode .lesson-figure, body.dark-mode .variable-list, body.dark-mode .note-card { background: #684457; border-color: #916D83; }
+body.dark-mode .lesson-figure figcaption, body.dark-mode .concept-card p, body.dark-mode .concept-list p, body.dark-mode .variable-list li, body.dark-mode .note-card li { color: #D5B8C8; }
+@media (max-width: 850px) { .concept-grid { grid-template-columns: 1fr; } }
+
+/* Topic 02 — structural idealization and load-path diagrams */
+.support-symbol {
+    position: relative;
+    min-height: 76px;
+    margin: 18px auto 8px;
+    width: min(190px, 100%);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+.support-beam { position: absolute; top: 15px; left: 12%; right: 12%; height: 6px; border-radius: 3px; background: var(--pink); }
+.roller-dots { position: absolute; top: 24px; font-size: 13px; letter-spacing: 7px; color: var(--pink-dark); }
+.support-triangle { position: absolute; top: 20px; width: 0; height: 0; border-left: 16px solid transparent; border-right: 16px solid transparent; border-bottom: 24px solid var(--pink-light); }
+.support-ground { position: absolute; top: 47px; left: 9%; right: 9%; height: 2px; background: var(--border); }
+.support-wall { position: absolute; top: 8px; left: 12%; width: 10px; height: 45px; border-radius: 2px; background: var(--pink-light); border-right: 2px solid var(--pink-dark); }
+.support-label { position: absolute; top: 56px; font-size: 11px; color: var(--text-muted); }
+.load-path-flow { display: flex; flex-direction: column; align-items: center; gap: 7px; margin: 18px auto; max-width: 360px; }
+.load-path-node { width: 100%; text-align: center; padding: 13px 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--white); color: var(--text-dark); font-weight: 600; }
+.load-path-node small { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; color: var(--text-muted); }
+.load-path-arrow { color: var(--pink-dark); font-size: 22px; line-height: 1; font-weight: 600; }
+.load-path-end { background: var(--pink-pale); border-color: var(--pink-light); }
+.figure-caption { text-align: center; font-size: 12px; line-height: 1.6; color: var(--text-muted); margin-top: 12px; }
+body.dark-mode .load-path-node { background: #684457; border-color: #916D83; color: #F9EAF2; }
+body.dark-mode .load-path-end { background: #593849; }
+
+/* ==========================================
+   SCROLL TO TOP BUTTON
+   ========================================== */
+
+.scroll-top-btn {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 100;
+
+    width: 46px;
+    height: 46px;
+    border: 1px solid var(--pink-dark);
+    border-radius: 50%;
+
+    background-color: var(--pink);
+    color: #FFF8FC;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(117, 70, 95, 0.25);
+
+    /* Hidden until the user scrolls down */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: 0.25s ease;
+}
+
+.scroll-top-btn.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top-btn:hover {
+    background-color: var(--pink-dark);
+}
+
+body.dark-mode .scroll-top-btn {
+    color: #3D2433;
+}
+
+@media (max-width: 520px) {
+    .scroll-top-btn {
+        right: 16px;
+        bottom: 16px;
+        width: 42px;
+        height: 42px;
+    }
+}
+
+/* ==========================================
+   SPACING FIXES AND TOPICS 03-05 ELEMENTS
+   ========================================== */
+
+/* Space between paragraphs, boxes, formulas, and pictures */
+.lesson-section-content .lesson-subsection > * + * { margin-top: 12px; }
+
+/* Let formulas written in words wrap instead of being cut off */
+.formula.formula-words { white-space: normal; }
+
+/* Numbered lists inside note boxes */
+.note-card ol { margin: 8px 0 0; padding-left: 22px; }
+
+/* Picture sizes */
+.figure-chart img { max-height: 640px; }
+.figure-formula img { max-height: 190px; }
+
+/* Line over a symbol */
+.overline { text-decoration: overline; }
+
+/* Macaulay function table */
+.lesson-table { width: 100%; border-collapse: collapse; text-align: center; font-family: Georgia, "Times New Roman", serif; background: var(--white); }
+.lesson-table th, .lesson-table td { border: 1px solid var(--border); padding: 12px; }
+.lesson-table th { background: var(--pink-pale); color: var(--pink-dark); }
+body.dark-mode .lesson-table { background: #684457; }
+body.dark-mode .lesson-table th, body.dark-mode .lesson-table td { border-color: #916D83; }
+body.dark-mode .lesson-table th { background: #593849; color: #E7AFCB; }
+/* ==========================================
+   SOFT SILK BACKGROUND
+   ========================================== */
+
+body {
+    background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(152, 107, 132, 0.05) 50px),
+        repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(152, 107, 132, 0.05) 50px),
+        url("images/silk-background.jpg");
+    background-size: auto, auto, 1600px 1200px;
+}
+
+body.dark-mode {
+    background-image:
+        repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(255, 220, 238, 0.04) 50px),
+        repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(255, 220, 238, 0.04) 50px),
+        url("images/silk-background-dark.jpg");
+}
+/* ==========================================
+   NEXT TOPIC BUTTON
+   ========================================== */
+
+.next-topic {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px 28px;
+    background-color: var(--pink);
+    border: 1px solid var(--pink-dark);
+    border-radius: 16px;
+
+    color: #FFF8FC;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.next-topic:hover {
+    background-color: var(--pink-dark);
+    transform: translateY(-3px);
+}
+
+.next-topic small {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    margin-bottom: 4px;
+}
+
+.next-topic strong {
+    font-size: 17px;
+}
+
+.next-topic-arrow {
+    font-size: 26px;
+}
+
+body.dark-mode .next-topic {
+    color: #3D2433;
+}
+/* ==========================================
+   PREVIOUS TOPIC BUTTON
+   ========================================== */
+
+.topic-pager {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.next-topic.previous-topic {
+    justify-content: flex-start;
+    background-color: var(--white);
+    border-color: var(--pink);
+    color: var(--text-dark);
+}
+
+.next-topic.previous-topic:hover {
+    background-color: var(--pink-pale);
+}
+
+body.dark-mode .next-topic.previous-topic {
+    color: #F9EAF2;
+}
+
+/* Stack the buttons on phones */
+@media (max-width: 600px) {
+    .topic-pager {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==========================================
+   TOPIC 3 - BOXED METHODS AND CLASSIFICATIONS
+   ========================================== */
+
+#truss-classification .lesson-section-content,
+#truss-analysis .lesson-section-content {
+    gap: 12px;
+}
+
+#truss-classification .lesson-subsection,
+#truss-analysis .lesson-subsection {
+    background-color: var(--pink-pale);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+body.dark-mode #truss-classification .lesson-subsection,
+body.dark-mode #truss-analysis .lesson-subsection {
+    background-color: #593849;
+    border-color: #916D83;
+}
+/* ==========================================
+   TOPIC 6 - LIBRARY CARD AND LISTS
+   ========================================== */
+
+/* Card color in List and Grid view */
+.topic-list .topic-item:nth-child(6) {
+    background-color: #E7AFCB !important;
+    border-color: #C879A1 !important;
+}
+
+body.dark-mode .topic-list .topic-item:nth-child(6) {
+    background-color: #986D86 !important;
+    border-color: #D0A3BC !important;
+}
+
+/* Numbered and bulleted lists inside the darker boxes */
+.concept-list ol,
+.concept-list ul {
+    margin-top: 8px;
+    padding-left: 22px;
+}
+
+.concept-list li {
+    margin: 6px 0;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text-muted);
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulas | STRUCTURA</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="flashcards.css">
+    <link rel="stylesheet" href="features.css">
+</head>
+<body class="formula-body">
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">
+            <img src="images/structura_logo.png" alt="STRUCTURA logo" class="logo-icon">
+            <div class="logo-text">
+                <h1>STRUCTURA</h1>
+                <p>STRUCTURAL THEORY</p>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-button">Home</a>
+            <a href="library.html" class="nav-button">Library</a>
+            <a href="formulas.html" class="nav-button">Formulas</a>
+            <a href="flashcards.html" class="nav-button">Flashcards</a>
+
+            <button id="theme-toggle" class="theme-toggle" type="button"
+                aria-label="Switch to dark mode" title="Switch to dark mode">
+                <span id="theme-icon">☾</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="formula-page flash-page">
+
+        <section class="flash-hero">
+            <p class="section-label">STRUCTURA REFERENCE</p>
+            <h2>Formula Sheet.</h2>
+            <p>All the formulas from every topic, together in one place.</p>
+        </section>
+
+        <div class="flash-filters" id="formula-filters"></div>
+
+        <div class="flash-actions">
+            <button type="button" class="flash-btn primary" id="formula-print">⎙ Print / Save as PDF</button>
+        </div>
+        <p class="formula-note">The button prints the topics currently shown.</p>
+
+        <h2 class="print-heading">STRUCTURA · Structural Theory Formula Sheet</h2>
+
+        <div class="formula-list" id="formula-list"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="formulas.js"></script>
+</body>
+</html>

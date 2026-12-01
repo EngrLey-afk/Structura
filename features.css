@@ -1,0 +1,169 @@
+/* ==========================================
+   STRUCTURA - EXTRA FEATURES
+   Loaded after style.css, so it only adds or adjusts these items.
+   ========================================== */
+
+/* ---------- "On this page" menu stays on screen ---------- */
+.topic-sidebar { align-self: stretch; }
+.lesson-section-content > * { scroll-margin-top: 20px; }
+
+/* ---------- Small buttons used by the new features ---------- */
+.soft-button {
+    padding: 10px 18px;
+    border: 1px solid var(--pink);
+    border-radius: 20px;
+    background-color: var(--white);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+.soft-button:hover { transform: translateY(-1px); }
+.soft-button:disabled { opacity: 0.55; cursor: default; transform: none; }
+.soft-button[hidden], .search-results[hidden] { display: none; }
+
+/* ---------- Live search results ---------- */
+.search-results { margin-top: 16px; text-align: left; }
+.search-count { font-size: 13px; color: var(--text-dark); margin-bottom: 10px; }
+.search-result-list { display: grid; gap: 8px; }
+.search-result {
+    display: block;
+    padding: 13px 16px;
+    border: 1px solid #DDA5C2;
+    border-radius: 12px;
+    background-color: #FFF8FC;
+    color: #75465F;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.2s ease;
+}
+.search-result:hover, .search-result:focus-visible { border-color: #995675; transform: translateY(-1px); }
+.search-result small { display: block; font-size: 10px; font-weight: 700; letter-spacing: 1px; color: #995675; }
+.search-result strong { display: block; font-size: 15px; margin: 2px 0; }
+.search-result span { display: block; font-size: 12px; line-height: 1.6; color: #7A4F68; }
+.search-result mark { background-color: #F4B8D4; color: inherit; border-radius: 3px; }
+.search-results > .soft-button { margin-top: 12px; }
+
+body.dark-mode .search-count { color: #F9EAF2; }
+body.dark-mode .search-result { background-color: #593849; border-color: #916D83; color: #F9EAF2; }
+body.dark-mode .search-result small { color: #E7AFCB; }
+body.dark-mode .search-result span { color: #D5B8C8; }
+body.dark-mode .search-result mark { background-color: #9C5C7E; }
+
+/* ---------- Finished topics ---------- */
+.study-progress, .finish-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background-color: var(--white);
+    color: var(--text-dark);
+    font-size: 14px;
+}
+.study-progress { margin-bottom: 16px; }
+.study-progress-info { flex: 1; min-width: 190px; }
+.progress-track { height: 8px; margin-top: 8px; border-radius: 8px; background-color: var(--pink-pale); overflow: hidden; }
+.progress-track span { display: block; height: 100%; background-color: var(--pink); transition: width 0.3s ease; }
+.finished-badge {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 3px 11px;
+    border-radius: 20px;
+    background-color: #995675;
+    color: #FFF8FC;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+body.dark-mode .finished-badge { background-color: #F4CDDF; color: #593849; }
+.finish-box { margin-bottom: 16px; }
+.finish-box.done { border-color: var(--pink-dark); background-color: var(--pink-pale); }
+
+/* ---------- All formulas page ---------- */
+.formula-note { text-align: center; font-size: 12px; margin-top: 12px; }
+.formula-list { display: grid; gap: 22px; margin-top: 24px; }
+.formula-topic[hidden] { display: none; }
+.formula-list .summary-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+    gap: 12px;
+}
+.formula-list .summary-group > :not(.formula-card) { grid-column: 1 / -1; }
+.formula-list .formula-card { min-width: 0; overflow-x: auto; }
+.formula-list .keep-together > h4 + figure { margin-top: 12px; }
+.formula-start + .lesson-section-content { margin-top: 24px; }
+.formula-lesson-link { display: inline-block; margin-top: 18px; color: var(--pink-dark); font-size: 13px; font-weight: 700; text-decoration: none; }
+.formula-lesson-link:hover { text-decoration: underline; }
+.print-heading { display: none; }
+@media (max-width: 400px) { .formula-list .formula { font-size: 16px; } }
+
+/* ---------- "On this page" on phones and tablets: a slim bar that stays on top ---------- */
+@media (max-width: 850px) {
+    .topic-layout { display: block; }
+    .topic-sidebar { position: sticky; top: 0; z-index: 20; margin-bottom: 20px; }
+    .topic-sidebar-inner { padding: 10px 12px; box-shadow: 0 6px 14px rgba(117, 70, 95, 0.14); }
+    .topic-sidebar-inner .sidebar-label { margin: 0 0 4px; }
+    #topic-navigation { position: relative; flex-wrap: nowrap; overflow-x: auto; }
+    .topic-nav-link { flex-shrink: 0; white-space: nowrap; }
+    .lesson-section, .lesson-section-content > * { scroll-margin-top: var(--menu-space, 100px); }
+}
+
+/* ---------- Tidy top menu on phones ---------- */
+@media (max-width: 700px) {
+    .navbar {
+        position: relative;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 15px 0;
+    }
+    .navbar .logo { padding-right: 48px; min-height: 44px; }
+    .navbar .nav-links {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+    }
+    .navbar .nav-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 9px 2px;
+        font-size: 12px;
+        white-space: nowrap;
+    }
+    .navbar .theme-toggle { position: absolute; top: 19px; right: 0; height: 36px; }
+    .study-progress, .finish-box { padding: 14px 16px; }
+}
+
+/* ---------- Printing the formula page ---------- */
+@media print {
+    @page { margin: 12mm; }
+    body.formula-body, body.formula-body.dark-mode { background: #fff; padding: 0; }
+    .formula-body .navbar, .formula-body .flash-hero, .formula-body .flash-filters, .formula-body .flash-actions,
+    .formula-body .formula-note, .formula-body .formula-lesson-link, .formula-body .scroll-top-btn { display: none !important; }
+    .formula-body main { max-width: none; padding: 0; }
+    .formula-body .print-heading { display: block; margin-bottom: 10px; text-align: center; font-size: 20px; color: #75465F; }
+    .formula-body .formula-list { display: block; margin: 0; }
+    .formula-body .formula-topic { margin: 0 0 14px; padding: 0; border: 0; box-shadow: none; background: none; }
+    .formula-body .lesson-section-header { margin-bottom: 8px; padding-bottom: 6px; break-after: avoid; }
+    .formula-body .lesson-section-content { display: block; }
+    .formula-body .formula-list { padding: 0 1px; }
+    .formula-body .keep-together, .formula-body .summary-group:not(.has-figure) { break-inside: avoid; }
+    .formula-body .formula-start + .lesson-section-content { margin-top: 0; }
+    .formula-body .summary-group { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-bottom: 12px; }
+    .formula-body .summary-group h4 { break-after: avoid; }
+    .formula-body .formula-card { padding: 8px; break-inside: avoid; overflow: visible; }
+    .formula-body .formula-label { margin-bottom: 3px; font-size: 9px; }
+    .formula-body .formula { font-size: 15px; padding: 2px 0; }
+    .formula-body .formula-words { white-space: normal; }
+    .formula-body .formula-card small, .formula-body .lesson-figure figcaption { font-size: 10px; margin-top: 3px; }
+    .formula-body .lesson-figure { padding: 6px; break-inside: avoid; }
+    .formula-body .lesson-figure img { max-height: 105mm; }
+    .formula-body .lesson-table th, .formula-body .lesson-table td { padding: 6px; font-size: 13px; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
